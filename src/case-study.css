@@ -8,6 +8,8 @@ figure { margin: 0; }
 figcaption { color: var(--soft); font-size: 15.5px; line-height: 1.4; }
 .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 
+.demo video { display: block; width: 100%; height: auto; margin: 0 0 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+
 .shot-zoom { width: 100%; margin: 0 0 8px; font: inherit; cursor: zoom-in; }
 .shot-zoom:hover { border-color: var(--soft); }
 .shot-zoom:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
