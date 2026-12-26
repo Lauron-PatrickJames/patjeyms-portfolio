@@ -157,6 +157,13 @@ function tuckNav(): void {
   }, { passive: true });
 }
 
+/** "starting January 2027" becomes "starting now" once January is here. */
+function updateStartDate(): void {
+  if (Date.now() < new Date(2027, 0, 1).getTime()) return;
+  document.querySelectorAll('[data-start]').forEach(el => { el.textContent = 'starting now'; });
+}
+
+updateStartDate();
 navMarker();
 tuckNav();
 fillTimeline();
