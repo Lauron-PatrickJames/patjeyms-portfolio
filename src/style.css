@@ -184,8 +184,11 @@ section { padding: 34px 0; }
   background: radial-gradient(closest-side, rgba(36,33,28,.5), rgba(36,33,28,.16) 60%, transparent);
 }
 
-.more { display: flex; flex-wrap: wrap; gap: 4px 13px; font-size: 15px; }
-.more .go { color: var(--blue); font-weight: 700; }
+.more, .more > span { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.more > span { gap: 4px 13px; font-size: 15px; }
+.more > span a { padding: 2px 0; }
+.more .go { padding: 5px 14px; background: var(--blue); color: #fff; font-weight: 700; text-decoration: none; }
+.more .go:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
 .go span { display: inline-block; transition: transform .25s; }
 .go:hover span { transform: translateX(5px); }
 
@@ -353,6 +356,9 @@ footer { display: flex; justify-content: space-between; align-items: baseline; f
   .hello { grid-template-columns: 1fr; gap: 40px; padding-top: 28px; }
   .photos { width: 100%; max-width: 420px; margin: 0 auto; }
   .project { gap: 22px; padding: 22px; }
+  .school { grid-template-columns: 1fr; gap: 26px; }
+  .aside { display: flex; gap: 50px; align-items: flex-start; }
+  .aside .certs { margin-top: 8px; }
 }
 @media (max-width: 700px) {
   body { font-size: 17px; }
@@ -373,7 +379,6 @@ footer { display: flex; justify-content: space-between; align-items: baseline; f
   .lid::after, .lid-back, .deck, .laptop::after { display: none; }
   .tabbed .page:not(.on) { display: none; }
   .tabbed .url { padding-right: 12px; }
-  .more .go { flex-basis: 100%; }
   .next { position: static; display: block; margin: 0 14px 14px auto; }
   .stop { display: none; }
   .tabs button { flex: 1 1 0; padding: 9px 10px; }
@@ -383,7 +388,8 @@ footer { display: flex; justify-content: space-between; align-items: baseline; f
   .timeline li { padding-left: 30px; }
   .timeline li::before { left: -1px; top: 18px; }
   .timeline::before, .timeline::after, .timeline li:last-child::after { left: 6px; }
-  .school { grid-template-columns: 1fr; gap: 26px; }
+  .aside { display: block; }
+  .aside .certs { margin-top: 26px; }
   .roles { grid-template-columns: 1fr; padding: 24px 20px; }
   .roles > div + div { border-left: 0; border-top: 1px solid var(--line); padding: 20px 0 0; margin: 20px 0 0; }
   .sticky { width: 220px; }

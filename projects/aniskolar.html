@@ -63,7 +63,7 @@
   <h2 class="label">a quick demo</h2>
   <figure class="demo" data-in>
     <div class="shot">
-      <video controls muted playsinline preload="none" width="1280" height="720" poster="/src/assets/aniskolar/landing.webp" src="/src/assets/aniskolar/demo.mp4" aria-label="A silent AniSkolar demo with captions. A student compares scholarships and applies, an office reviews it, the scholar logs duty hours, the duty office confirms them and evaluates the scholar, and the scholarship office writes an announcement."></video>
+      <video controls muted playsinline preload="none" width="1280" height="720" poster="/src/assets/aniskolar/demo-poster.webp" src="/src/assets/aniskolar/demo.mp4" aria-label="A silent AniSkolar demo with captions. A student compares scholarships and applies, an office reviews it, the scholar logs duty hours, the duty office confirms them and evaluates the scholar, and the scholarship office writes an announcement."></video>
       <button class="play" type="button" hidden>watch the 48-second demo</button>
     </div>
     <figcaption>No sound. It goes from a student applying to the office's announcements. The names are made up.</figcaption>
@@ -84,9 +84,11 @@
     <div><dt>14 other offices</dt><dd>Run their own scholarships and see only their own scholars.</dd></div>
     <div><dt>Duty office heads</dt><dd>Confirm the hours scholars log, then evaluate them.</dd></div>
   </dl>
+  <p class="after">I've talked to 11 of the 15 offices so far. Some asked for small changes, and others are eager to start using it, especially the AdSO.</p>
 </section>
 
 <section class="shots">
+  <h2 class="label">a closer look</h2>
   <figure data-in>
     <button class="shot shot-zoom" type="button" aria-label="Enlarge: Renewal tells you what to have ready before you start."><picture><source media="(max-width: 700px)" srcset="/src/assets/aniskolar/renewal-phone.webp"><img src="/src/assets/aniskolar/renewal.webp" width="1116" height="366" loading="lazy" alt="A renewal for the Student Financial Aid Grant, with a checklist of what to have ready: a GPA of 2.50 or higher, no failing grades and a photo of the certified grades."></picture></button>
     <figcaption>Renewal tells you what to have ready before you start.</figcaption>
@@ -147,7 +149,7 @@
   <h2 class="label">things I had to figure out</h2>
 
   <h3>Rules belong on the server</h3>
-  <p>A student can hold only one internally funded scholarship. SFAG applications open only in June and July. Duty can't be logged over lunch. The API checks all of this on every save, so nobody gets around it by editing the page.</p>
+  <p>A student can hold only one internally funded scholarship. Student Financial Aid Grant applications open only in June and July. Duty can't be logged over lunch. The API checks all of this on every save, so nobody gets around it by editing the page.</p>
 
   <h3>Sorting renewals automatically</h3>
   <p>Each renewal is checked against the GPA, failing grades, documents, duty hours and evaluation, then marked eligible, waiting, needs review or not eligible, with the reasons. Staff can approve everyone eligible at once and spend their time on the rest.</p>
@@ -166,19 +168,19 @@
 </section>
 
 <section>
-  <h2 class="label">still to do</h2>
+  <h2 class="label">what's next</h2>
   <ul class="todo">
     <li>Hand it over to the 15 offices. It's online and tested.</li>
-    <li>Send email from the Scholarship Office's own address, once DLSU-D IT allows it</li>
-    <li>Set up accounts for COSA</li>
-    <li>Add the Heraldo Filipino scholarship details and the full 19-item evaluation form</li>
+    <li>Send email from the Scholarship Office's own address, once the university's IT office allows it.</li>
+    <li>Give the scholars' organization its own accounts.</li>
+    <li>Add the student publication's scholarship and the full 19-item evaluation form.</li>
   </ul>
 </section>
 </main>
 
 <footer>
   <a href="../#aniskolar">← Back to my projects</a>
-  <a href="mailto:pjameslauron@gmail.com">Ask me about it</a>
+  <a href="../#contact">Ask me about it</a>
 </footer>
 </div>
 

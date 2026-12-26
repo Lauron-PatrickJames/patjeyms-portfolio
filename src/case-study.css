@@ -5,10 +5,14 @@
 .intro .tools { margin-top: 18px; }
 section > p { margin: 0 0 14px; }
 figure { margin: 0; }
+.proof { margin-top: 30px; }
+section > .after { margin: 18px 0 0; }
 figcaption { color: var(--soft); font-size: 15px; line-height: 1.4; }
 .shots { display: grid; gap: 30px; }
+.shots .label { justify-self: start; margin-bottom: -10px; }
 
 .demo .shot { position: relative; margin: 0 0 8px; }
+.demo .play { top: 50%; bottom: auto; translate: -50% -50%; background: #ffe27a; }
 
 .shot-zoom { width: 100%; margin: 0 0 8px; font: inherit; cursor: zoom-in; }
 .shot-zoom:hover { border-color: var(--soft); }

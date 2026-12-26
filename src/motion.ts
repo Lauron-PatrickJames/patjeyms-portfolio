@@ -165,9 +165,9 @@ function tuckNav(): void {
   }, { passive: true });
 }
 
-/** "starting January 2027" becomes "starting now" once January is here. */
+/** "starting January 2027" becomes "starting now" once January is over. */
 function updateStartDate(): void {
-  if (Date.now() < new Date(2027, 0, 1).getTime()) return;
+  if (Date.now() < new Date(2027, 1, 1).getTime()) return;
   document.querySelectorAll('[data-start]').forEach(el => { el.textContent = 'starting now'; });
 }
 
