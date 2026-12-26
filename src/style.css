@@ -220,7 +220,6 @@ footer { display: flex; justify-content: space-between; align-items: baseline; f
   .held { cursor: grabbing; transition: none; z-index: 5; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition { navigation: auto; } /* the AniSkolar screenshot grows into its own page */
   .marker { transition: translate .4s cubic-bezier(.3, 1.3, .5, 1), width .4s cubic-bezier(.3, 1.3, .5, 1), opacity .2s; }
   .bar { animation: hang .6s cubic-bezier(.2, 1.4, .4, 1) backwards; }
   .hint { animation: appear .3s 1.6s backwards; }
