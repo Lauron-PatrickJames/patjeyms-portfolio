@@ -6,10 +6,11 @@ export default defineConfig({
   base: './',
   build: {
     rollupOptions: {
-      // one entry per page: the annual report, plus each case-study supplement
+      // one entry per page
       input: {
         main: 'index.html',
         aniskolar: 'projects/aniskolar.html',
+        talentflow: 'projects/talentflow.html',
       },
     },
   },

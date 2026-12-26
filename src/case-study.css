@@ -21,6 +21,23 @@ figcaption { color: var(--soft); font-size: 15.5px; line-height: 1.4; }
 .diagram .wire.red { stroke: var(--blue); }
 .diagram .lbl { font-size: 14px; fill: var(--blue); }
 
+/* the same system as a simple list: replaces the diagram on phones, and shows TalentFlow's steps */
+.layers { list-style: none; margin: 0; padding: 0; }
+.layers li { position: relative; background: var(--card); border: 1px solid var(--line); padding: 12px 18px; }
+.layers li + li { margin-top: 30px; }
+.layers li + li::before { content: "↓"; position: absolute; left: 22px; top: -30px; line-height: 30px; font-size: 20px; color: var(--blue); }
+.layers b { display: block; }
+.diagram + .layers { display: none; }
+.steps { counter-reset: step; }
+.steps b::before { counter-increment: step; content: counter(step) ". "; color: var(--blue); }
+
+.table { overflow-x: auto; margin: 0 0 14px; }
+table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); }
+th, td { text-align: left; padding: 9px 16px; border-top: 1px solid var(--line); }
+th { font-size: 15px; font-weight: 400; color: var(--soft); border-top: 0; }
+th + th, td + td { white-space: nowrap; }
+.miss td:last-child { font-weight: 700; color: #b3361f; }
+
 .decisions h3 { margin: 22px 0 4px; font-size: 20px; }
 .todo { margin: 0; padding-left: 1.2em; }
 .todo li { margin: 6px 0; }
@@ -31,4 +48,9 @@ figcaption { color: var(--soft); font-size: 15.5px; line-height: 1.4; }
 .lb-cap { margin: 10px 2px 0; color: var(--soft); }
 .lb-close { display: block; margin: 0 0 10px auto; border: 0; background: none; font: inherit; text-decoration: underline; cursor: pointer; }
 
-@media (max-width: 700px) { .shots { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .shots { grid-template-columns: 1fr; }
+  .diagram { display: none; }
+  .diagram + .layers { display: block; }
+  th, td { padding: 9px 11px; }
+}

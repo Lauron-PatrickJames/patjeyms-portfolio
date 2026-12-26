@@ -144,7 +144,21 @@ function driftPhotos(): void {
   });
 }
 
+/** On short screens the nav gets out of the way going down and comes back going up. */
+function tuckNav(): void {
+  const bar = document.querySelector<HTMLElement>('.bar');
+  if (!bar) return;
+  let last = scrollY;
+  addEventListener('scroll', () => {
+    const y = scrollY;
+    if (Math.abs(y - last) < 6) return;
+    bar.classList.toggle('away', innerHeight < 760 && y > last && y > 160);
+    last = y;
+  }, { passive: true });
+}
+
 navMarker();
+tuckNav();
 fillTimeline();
 driftPhotos();
 revealOnScroll();
