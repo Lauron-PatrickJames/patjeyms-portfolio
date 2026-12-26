@@ -25,6 +25,7 @@
 <link rel="stylesheet" href="/src/style.css">
 <!-- inline so the browser knows before the stylesheet arrives -->
 <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+<script>if (location.hash) document.documentElement.classList.add('returning')</script>
 </head>
 <body class="home">
 <div class="wrap" id="top">
@@ -73,8 +74,8 @@
 <section id="projects">
   <h2 class="label">projects</h2>
 
-  <article class="sheet project" data-in>
-    <a class="shot" href="projects/aniskolar"><img src="/src/assets/aniskolar/duty-card.webp" width="999" height="658" alt="AniSkolar's duty hours screen: 25 of 70 hours confirmed, 45 left, and a form to add a duty"></a>
+  <article class="sheet project" id="aniskolar" data-in>
+    <a class="shot" href="projects/aniskolar"><img src="/src/assets/aniskolar/landing.webp" width="1172" height="672" alt="AniSkolar's home page: Fulfill Your Dreams with AniSkolar, over a green photo of the DLSU-D campus"></a>
     <div class="project-text">
       <h3>AniSkolar</h3>
       <p class="meta">Capstone, team of 3 · Lead full stack developer<br>May 2026 – now</p>
@@ -84,15 +85,8 @@
     </div>
   </article>
 
-  <article class="sheet project flip" data-in>
-    <div class="proof">
-      <a class="shot" href="projects/talentflow"><img src="/src/assets/talentflow/scores-card.webp" width="626" height="495" loading="lazy" alt="TalentFlow's review list: five applicants with AI fit scores from 100 down to 40"></a>
-      <p class="caption">Names changed.</p>
-      <div class="quote-check" role="img" aria-label="Example: for the requirement REST APIs, a line quoted from the résumé is found, so it counts">
-        <p>Needs REST APIs: <mark>“Built a REST API with Express”</mark></p>
-        <p class="verdict">quote found, so it counts</p>
-      </div>
-    </div>
+  <article class="sheet project flip" id="talentflow" data-in>
+    <a class="shot" href="projects/talentflow"><img src="/src/assets/talentflow/hiring.webp" width="949" height="790" loading="lazy" alt="TalentFlow's sign-in panel: Screen applicants faster, decide as a team, with an example pipeline and an applicant scored 88, a strong fit"></a>
     <div class="project-text">
       <h3>TalentFlow</h3>
       <p class="meta">Team of 5 · Technical lead<br>Sep – Dec 2026</p>

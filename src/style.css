@@ -105,6 +105,7 @@ section { padding: 34px 0; }
 .shot img { display: block; width: 100%; height: auto; border-radius: 3px; }
 .sheet { background: var(--card); border: 1px solid var(--line); box-shadow: 0 14px 28px -22px rgba(0,0,0,.5); }
 .project { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; padding: 30px; }
+.project { scroll-margin-top: 28px; }
 .project + .project { margin-top: 34px; }
 .flip > :first-child { order: 2; }
 .project h3 { margin: 0; font-size: 30px; line-height: 1.15; }
@@ -112,21 +113,13 @@ section { padding: 34px 0; }
 .project-text p { margin: 0 0 12px; }
 .project-text .meta { margin-top: 4px; }
 .project-text .stack { color: var(--soft); font-size: 16px; }
-.project > .shot img, .hero-shot img { view-transition-name: aniskolar; }
 .project .shot { transform: rotate(-1.2deg); transition: transform .35s ease; }
+.flip .shot { transform: rotate(1.2deg); }
 .project .shot:hover { transform: rotate(0) scale(1.02); }
 .more { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 16px; }
 .more .go { color: var(--blue); font-weight: 700; }
 .go span { display: inline-block; transition: transform .25s; }
 .go:hover span { transform: translateX(5px); }
-
-/* TalentFlow: how the quote check works */
-.proof .shot { transform: rotate(1.2deg); }
-.proof .caption { margin: 8px 0 0; font-size: 14.5px; color: var(--soft); text-align: right; }
-.quote-check { background: #eaf1f8; padding: 12px 18px; margin-top: 10px; transform: rotate(-1deg); }
-.quote-check p { margin: 0; font-size: 16px; }
-.quote-check mark { color: inherit; background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 0 / 100% 100%; }
-.quote-check .verdict { font-family: var(--hand); font-weight: 700; font-size: 23px; line-height: 1.2; color: #1d6b47; }
 
 /* experience and school */
 .rows { list-style: none; padding: 0; margin: 0; }
@@ -255,15 +248,14 @@ footer { display: flex; justify-content: space-between; align-items: baseline; f
   .tape li.waiting:not(.seen) { translate: 0 14px; }
   .stick.waiting { translate: 0 -30px; scale: 1.25; transition: opacity .25s, translate .35s ease-in, scale .35s ease-in; }
   .stick.seen { scale: 1; }
-  .waiting mark { background-size: 0 100%; transition: background-size .8s ease-out .7s; }
-  .seen mark { background-size: 100% 100%; }
-  .waiting .verdict { opacity: 0; transition: opacity .3s 1.5s; }
-  .seen .verdict { opacity: 1; }
   .waiting .postmark { opacity: 0; scale: 1.5; transition: opacity .12s .9s, scale .22s ease-in .8s; }
   .seen .postmark { opacity: .62; scale: 1; }
   .waiting .sig { clip-path: inset(-20% 100% -20% -5%); transition: clip-path 1s cubic-bezier(.5, 0, .3, 1) .6s; }
   .seen .sig { clip-path: inset(-20% -5% -20% -5%); }
 }
+/* back from a project page: land on it calmly, without replaying the intro */
+.returning:not(.settled) { scroll-behavior: auto; }
+.returning :is(.bar, .write, .mark, .polaroid, .hint, .hint path) { animation: none !important; }
 @keyframes write { from { clip-path: inset(-20% 100% -20% -5%); } to { clip-path: inset(-20% -5% -20% -5%); } }
 @keyframes hang { from { translate: 0 -90px; rotate: -3deg; } }
 @keyframes appear { from { opacity: 0; } }

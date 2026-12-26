@@ -16,7 +16,9 @@ function revealOnScroll(): void {
     });
   }, { rootMargin: '0px 0px -8% 0px' });
 
+  const returning = document.documentElement.classList.contains('returning');
   document.querySelectorAll('[data-in], .label').forEach(el => {
+    if (returning && el.closest('#projects')) return; // already seen: show it straight away
     el.classList.add('waiting');
     io.observe(el);
   });
@@ -149,10 +151,14 @@ function tuckNav(): void {
   const bar = document.querySelector<HTMLElement>('.bar');
   if (!bar) return;
   let last = scrollY;
+  let byHand = false; // jumps from links must not hide the nav, only real scrolling
+  const hand = (): void => { byHand = true; };
+  for (const type of ['wheel', 'touchmove', 'keydown']) addEventListener(type, hand, { passive: true });
+  addEventListener('click', () => { byHand = false; });
   addEventListener('scroll', () => {
     const y = scrollY;
     if (Math.abs(y - last) < 6) return;
-    bar.classList.toggle('away', innerHeight < 760 && y > last && y > 160);
+    bar.classList.toggle('away', byHand && innerHeight < 760 && y > last && y > 160);
     last = y;
   }, { passive: true });
 }
@@ -162,6 +168,9 @@ function updateStartDate(): void {
   if (Date.now() < new Date(2027, 0, 1).getTime()) return;
   document.querySelectorAll('[data-start]').forEach(el => { el.textContent = 'starting now'; });
 }
+
+// after landing on a project, links on this page scroll smoothly again
+addEventListener('load', () => setTimeout(() => document.documentElement.classList.add('settled'), 300));
 
 updateStartDate();
 navMarker();
