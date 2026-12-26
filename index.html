@@ -74,27 +74,52 @@
 <section id="projects">
   <h2 class="label">projects</h2>
 
-  <article class="sheet project" id="aniskolar" data-in>
-    <a class="shot" href="projects/aniskolar"><img src="/src/assets/aniskolar/landing.webp" width="1172" height="672" alt="AniSkolar's home page: Fulfill Your Dreams with AniSkolar, over a green photo of the DLSU-D campus"></a>
-    <div class="project-text">
-      <h3>AniSkolar</h3>
-      <p class="meta">Capstone, team of 3 · Lead full stack developer<br>May 2026 – now</p>
-      <p>A scholarship portal that 15 DLSU-D scholarship offices will use to replace a paper process. Students apply, renew and log their duty hours, and each office reviews its own applicants. More than 250 automated tests cover it.</p>
-      <p class="stack">React, TypeScript, Node.js, Express, MongoDB, Azure</p>
-      <div class="more"><a class="go" href="projects/aniskolar">How it was built <span>→</span></a><a href="https://www.aniskolar.com/">Live site ↗︎</a><a href="https://github.com/Lauron-PatrickJames/AniSkolar_Frontend">Frontend ↗︎</a><a href="https://github.com/Lauron-PatrickJames/AniSkolar_Backend">Backend ↗︎</a></div>
-    </div>
-  </article>
+  <div class="laptop">
+    <div class="lid">
+      <div class="lid-back" aria-hidden="true"><span>pat</span></div>
+      <div class="screen">
+        <div class="tabs" aria-label="Projects">
+          <button type="button" data-page="aniskolar" data-letter="A" style="--tab: #17633f">AniSkolar</button>
+          <button type="button" data-page="talentflow" data-letter="T" style="--tab: #4a1fc4">TalentFlow</button>
+        </div>
 
-  <article class="sheet project flip" id="talentflow" data-in>
-    <a class="shot" href="projects/talentflow"><img src="/src/assets/talentflow/hiring.webp" width="949" height="790" loading="lazy" alt="TalentFlow's sign-in panel: Screen applicants faster, decide as a team, with an example pipeline and an applicant scored 88, a strong fit"></a>
-    <div class="project-text">
-      <h3>TalentFlow</h3>
-      <p class="meta">Team of 5 · Technical lead<br>Sep – Dec 2026</p>
-      <p>An applicant tracking system that screens résumés with Gemini. For every requirement it says you meet, it has to point to words in your résumé. If they aren't there, the match doesn't count. I built the AI scoring and the recruiter's search and compare tools, and reviewed the team's code.</p>
-      <p class="stack">Angular, NestJS, TypeScript, PostgreSQL, Drizzle, Gemini API</p>
-      <div class="more"><a class="go" href="projects/talentflow">How it was built <span>→</span></a><a href="https://talentflow.appwrite.network/">Live site ↗︎</a><a href="https://github.com/dlsud-itd/project-trader-joes">Code ↗︎</a></div>
+        <article class="page" id="aniskolar" style="--blue: #17633f">
+          <p class="url"><span class="nav-icons" aria-hidden="true"><i></i><i></i></span><a href="https://www.aniskolar.com/">aniskolar.com</a></p>
+          <div class="project">
+            <div class="shot">
+              <video controls muted playsinline preload="none" width="1280" height="720" poster="/src/assets/aniskolar/landing.webp" src="/src/assets/aniskolar/demo.mp4" aria-label="A silent 48-second AniSkolar demo with captions: a student applies, an office reviews it, the scholar logs duty hours, the duty office confirms and evaluates, and the scholarship office writes an announcement."></video>
+              <button class="play" type="button" hidden>watch the 48-second demo</button>
+              <button class="stop" type="button" hidden>close ×</button>
+            </div>
+        <div class="project-text">
+          <h3>AniSkolar</h3>
+          <p class="meta">Capstone, team of 3 · Lead full stack developer<br>May 2026 – now</p>
+          <p>A scholarship portal that 15 DLSU-D scholarship offices will use to replace a paper process. Students apply, renew and log their duty hours, and each office reviews its own applicants. More than 250 automated tests cover it.</p>
+          <p class="stack">React, TypeScript, Node.js, Express, MongoDB, Azure</p>
+          <div class="more"><a class="go" href="projects/aniskolar">How it was built <span>→</span></a><a href="https://www.aniskolar.com/">Live site ↗︎</a><a href="https://github.com/Lauron-PatrickJames/AniSkolar_Frontend">Frontend ↗︎</a><a href="https://github.com/Lauron-PatrickJames/AniSkolar_Backend">Backend ↗︎</a></div>
+        </div>
+          </div>
+          <button class="next" type="button" data-show="talentflow" hidden>next: TalentFlow <span>→</span></button>
+        </article>
+
+        <article class="page" id="talentflow" style="--blue: #4a1fc4">
+          <p class="url"><span class="nav-icons" aria-hidden="true"><i></i><i></i></span><a href="https://talentflow.appwrite.network/">talentflow.appwrite.network</a></p>
+          <div class="project">
+            <a class="shot" href="projects/talentflow"><img src="/src/assets/talentflow/hiring.webp" width="949" height="790" loading="lazy" alt="TalentFlow's sign-in panel: Screen applicants faster, decide as a team, with an example pipeline and an applicant scored 88, a strong fit"></a>
+        <div class="project-text">
+          <h3>TalentFlow</h3>
+          <p class="meta">Team of 5 · Technical lead<br>Sep – Dec 2026</p>
+          <p>An applicant tracking system that screens résumés with Gemini. For every requirement it says you meet, it has to point to words in your résumé. If they aren't there, the match doesn't count. I built the AI scoring and the recruiter's search and compare tools, and reviewed the team's code.</p>
+          <p class="stack">Angular, NestJS, TypeScript, PostgreSQL, Drizzle, Gemini&nbsp;API</p>
+          <div class="more"><a class="go" href="projects/talentflow">How it was built <span>→</span></a><a href="https://talentflow.appwrite.network/">Live site ↗︎</a><a href="https://github.com/dlsud-itd/project-trader-joes">Code ↗︎</a></div>
+        </div>
+          </div>
+          <button class="next" type="button" data-show="aniskolar" hidden>next: AniSkolar <span>→</span></button>
+        </article>
+      </div>
     </div>
-  </article>
+    <img class="deck" src="/src/assets/laptop-deck.svg" width="1000" height="123" alt="">
+  </div>
 </section>
 
 <section id="experience">
@@ -131,8 +156,12 @@
 
 <section id="tools">
   <h2 class="label">tools I use</h2>
-  <ul class="tape"><li class="y" data-in>TypeScript</li><li class="b" data-in>React</li><li class="g" data-in>Node.js</li><li class="w" data-in>Express</li><li class="p" data-in>Angular</li><li class="y" data-in>NestJS</li><li class="g" data-in>MongoDB</li><li class="b" data-in>PostgreSQL</li><li class="p" data-in>Python</li></ul>
-  <ul class="tape small" aria-label="Other tools"><li data-in>JavaScript</li><li data-in>Tailwind CSS</li><li data-in>Azure</li><li data-in>Docker</li><li data-in>Playwright</li><li data-in>Vitest</li><li data-in>Gemini API</li></ul>
+  <dl class="tools">
+    <div><dt>Languages</dt><dd><ul class="tape y"><li data-in>TypeScript</li><li data-in>JavaScript</li><li data-in>Python</li></ul></dd></div>
+    <div><dt>Frontend</dt><dd><ul class="tape b"><li data-in>React</li><li data-in>Angular</li><li data-in>Tailwind CSS</li></ul></dd></div>
+    <div><dt>Backend</dt><dd><ul class="tape g"><li data-in>Node.js</li><li data-in>Express</li><li data-in>NestJS</li><li data-in>MongoDB</li><li data-in>PostgreSQL</li><li data-in>Gemini API</li></ul></dd></div>
+    <div><dt>Testing and cloud</dt><dd><ul class="tape p"><li data-in>Playwright</li><li data-in>Vitest</li><li data-in>Docker</li><li data-in>Azure</li></ul></dd></div>
+  </dl>
 </section>
 
 <section id="contact">
@@ -157,6 +186,7 @@
         <li><a href="mailto:pjameslauron@gmail.com">pjameslauron@gmail.com</a><button class="copy" type="button" data-copy="pjameslauron@gmail.com">Copy</button></li>
         <li><a href="https://www.linkedin.com/in/patjeyms/">linkedin.com/in/patjeyms</a></li>
         <li><a href="https://github.com/Lauron-PatrickJames">github.com/Lauron-PatrickJames</a></li>
+        <li><a href="https://www.instagram.com/patjeyms/">instagram.com/patjeyms</a></li>
         <li><a href="resume.pdf">Résumé (PDF)</a></li>
       </ul>
     </div>

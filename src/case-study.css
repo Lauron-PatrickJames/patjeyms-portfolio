@@ -5,10 +5,10 @@
 .intro .tools { margin-top: 18px; }
 section > p { margin: 0 0 14px; }
 figure { margin: 0; }
-figcaption { color: var(--soft); font-size: 15.5px; line-height: 1.4; }
-.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+figcaption { color: var(--soft); font-size: 15px; line-height: 1.4; }
+.shots { display: grid; gap: 30px; }
 
-.demo video { display: block; width: 100%; height: auto; margin: 0 0 8px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+.demo .shot { position: relative; margin: 0 0 8px; }
 
 .shot-zoom { width: 100%; margin: 0 0 8px; font: inherit; cursor: zoom-in; }
 .shot-zoom:hover { border-color: var(--soft); }
@@ -52,7 +52,6 @@ th + th, td + td { white-space: nowrap; }
 .lb-close { display: block; margin: 0 0 10px auto; border: 0; background: none; font: inherit; text-decoration: underline; cursor: pointer; }
 
 @media (max-width: 700px) {
-  .shots { grid-template-columns: 1fr; }
   .diagram { display: none; }
   .diagram + .layers { display: block; }
   th, td { padding: 9px 11px; }

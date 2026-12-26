@@ -2,6 +2,8 @@
  * Small handmade motions. The page is fully readable without this file:
  * anything that starts hidden is only hidden by the classes added here.
  */
+import { initLaptop } from './features/laptop';
+
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** Things are highlighted, written or placed the first time you scroll to them. */
@@ -173,6 +175,7 @@ function updateStartDate(): void {
 addEventListener('load', () => setTimeout(() => document.documentElement.classList.add('settled'), 300));
 
 updateStartDate();
+initLaptop(calm);
 navMarker();
 tuckNav();
 fillTimeline();

@@ -62,8 +62,11 @@
 <section>
   <h2 class="label">a quick demo</h2>
   <figure class="demo" data-in>
-    <video controls muted playsinline preload="none" width="1280" height="720" poster="/src/assets/aniskolar/demo-poster.webp" src="/src/assets/aniskolar/demo.mp4" aria-label="A silent AniSkolar demo with captions. A student compares scholarships and applies, an office reviews it, the scholar logs duty hours, the duty office confirms them and evaluates the scholar, and the scholarship office writes an announcement."></video>
-    <figcaption>48 seconds, no sound. It goes from a student applying to the office's announcements. The names are made up.</figcaption>
+    <div class="shot">
+      <video controls muted playsinline preload="none" width="1280" height="720" poster="/src/assets/aniskolar/landing.webp" src="/src/assets/aniskolar/demo.mp4" aria-label="A silent AniSkolar demo with captions. A student compares scholarships and applies, an office reviews it, the scholar logs duty hours, the duty office confirms them and evaluates the scholar, and the scholarship office writes an announcement."></video>
+      <button class="play" type="button" hidden>watch the 48-second demo</button>
+    </div>
+    <figcaption>No sound. It goes from a student applying to the office's announcements. The names are made up.</figcaption>
   </figure>
 </section>
 
@@ -85,11 +88,11 @@
 
 <section class="shots">
   <figure data-in>
-    <button class="shot shot-zoom" type="button" aria-label="Enlarge: Renewal tells you what to prepare, and what it's waiting for."><img src="/src/assets/aniskolar/renewal.webp" width="1917" height="903" loading="lazy" alt="The Scholarship Renewal page for the SFAG, 2nd semester: a checklist of what to prepare and a yellow notice saying renewal waits for the duty office's evaluation."></button>
-    <figcaption>Renewal tells you what to prepare, and what it's waiting for.</figcaption>
+    <button class="shot shot-zoom" type="button" aria-label="Enlarge: Renewal tells you what to have ready before you start."><picture><source media="(max-width: 700px)" srcset="/src/assets/aniskolar/renewal-phone.webp"><img src="/src/assets/aniskolar/renewal.webp" width="1116" height="366" loading="lazy" alt="A renewal for the Student Financial Aid Grant, with a checklist of what to have ready: a GPA of 2.50 or higher, no failing grades and a photo of the certified grades."></picture></button>
+    <figcaption>Renewal tells you what to have ready before you start.</figcaption>
   </figure>
   <figure data-in>
-    <button class="shot shot-zoom" type="button" aria-label="Enlarge: Duty hours. You can only pick times the office allows."><img src="/src/assets/aniskolar/duty-hours.webp" width="1895" height="903" loading="lazy" alt="The Duty Hours page: the assigned office, a locked deadline and required hours, progress figures (25 confirmed, 45 remaining, 22.5 per week) and a form to add a duty with the duty rules spelled out."></button>
+    <button class="shot shot-zoom" type="button" aria-label="Enlarge: Duty hours. You can only pick times the office allows."><picture><source media="(max-width: 700px)" srcset="/src/assets/aniskolar/duty-hours-phone.webp"><img src="/src/assets/aniskolar/duty-hours.webp" width="976" height="322" loading="lazy" alt="The form for adding a duty, with the date, time in and time out."></picture></button>
     <figcaption>Duty hours. You can only pick times the office allows.</figcaption>
   </figure>
 </section>
