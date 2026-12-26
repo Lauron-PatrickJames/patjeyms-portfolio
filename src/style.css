@@ -59,6 +59,8 @@ img { max-width: 100%; }
 .mark { background: linear-gradient(transparent 56%, var(--hl) 56% 88%, transparent 88%) no-repeat 0 0 / 100% 100%; padding: 0 .08em; }
 .lead { font-size: 21px; margin: 0 0 12px; }
 .hello p { margin: 0 0 12px; }
+.looking b { background: linear-gradient(transparent 58%, var(--hl) 58% 90%, transparent 90%); }
+.links a { display: inline-block; padding: 4px 0; }
 .links { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; padding: 0; margin: 22px 0 0; }
 
 /* loose paper: rests at --r, follows the mouse through --x and --y */
@@ -105,7 +107,7 @@ section { padding: 34px 0; }
 .project-text p { margin: 0 0 12px; }
 .project-text .meta { margin-top: 4px; }
 .project-text .stack { color: var(--soft); font-size: 16px; }
-.project .shot img, .hero-shot img { view-transition-name: aniskolar; }
+.project > .shot img, .hero-shot img { view-transition-name: aniskolar; }
 .project .shot { transform: rotate(-1.2deg); transition: transform .35s ease; }
 .project .shot:hover { transform: rotate(0) scale(1.02); }
 .more { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 16.5px; }
@@ -114,13 +116,12 @@ section { padding: 34px 0; }
 .go:hover span { transform: translateX(5px); }
 
 /* TalentFlow: how the quote check works */
-.quote-check { background: #eaf1f8; padding: 22px 24px; transform: rotate(1.2deg); }
-.quote-check p { margin: 0; }
-.quote-check .small { font-size: 14.5px; color: #52627a; }
-.quote-check .need { font-weight: 700; margin-bottom: 14px; }
-.quote-check .said { background: #fff; padding: 12px 14px; margin-top: 4px; }
+.proof .shot { transform: rotate(1.2deg); }
+.proof .caption { margin: 8px 0 0; font-size: 14.5px; color: var(--soft); text-align: right; }
+.quote-check { background: #eaf1f8; padding: 12px 18px; margin-top: 10px; transform: rotate(-1deg); }
+.quote-check p { margin: 0; font-size: 16px; }
 .quote-check mark { color: inherit; background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 0 / 100% 100%; }
-.quote-check .verdict { font-family: var(--hand); font-weight: 700; font-size: 25px; color: #1d6b47; margin-top: 10px; }
+.quote-check .verdict { font-family: var(--hand); font-weight: 700; font-size: 23px; line-height: 1.2; color: #1d6b47; }
 
 /* experience and school */
 .rows { list-style: none; padding: 0; margin: 0; }
@@ -163,6 +164,8 @@ section { padding: 34px 0; }
 .tape li:nth-child(even) { rotate: 1.2deg; }
 .tape li:nth-child(3n) { rotate: .4deg; }
 .tape .y { background: #fbe48c; } .tape .b { background: #c3d9ef; } .tape .p { background: #f6cbbd; } .tape .g { background: #cbe3c4; } .tape .w { background: #fffdf8; }
+
+.also { margin: 22px 0 0; color: var(--soft); }
 
 /* contact */
 .postcard {
@@ -266,6 +269,7 @@ footer { display: flex; justify-content: space-between; align-items: baseline; f
 
 /* ---------- smaller screens ---------- */
 @media (max-width: 900px) {
+  .photos .hint { display: none; }
   .hello { grid-template-columns: 1fr; gap: 40px; padding-top: 28px; }
   .photos { width: 100%; max-width: 420px; margin: 0 auto; }
   .project { grid-template-columns: 1fr; gap: 24px; }
