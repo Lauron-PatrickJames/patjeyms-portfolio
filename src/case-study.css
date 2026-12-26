@@ -6,6 +6,12 @@
 section > p { margin: 0 0 14px; }
 figure { margin: 0; }
 .proof { margin-top: 30px; }
+#on-leave { scroll-margin-top: 28px; }
+.wake { margin: 0; color: var(--soft); font-size: 15px; }
+.phone-only { display: none !important; }
+.up-next { margin: 26px 0 30px; text-align: right; font-family: var(--hand); font-weight: 700; font-size: 28px; line-height: 1.2; }
+.up-next a { color: var(--blue); text-decoration: none; }
+.up-next a:hover { text-decoration: underline; }
 section > .after { margin: 18px 0 0; }
 figcaption { color: var(--soft); font-size: 15px; line-height: 1.4; }
 .shots { display: grid; gap: 30px; }
@@ -57,6 +63,7 @@ th + th, td + td { white-space: nowrap; }
 
 @media (max-width: 700px) {
   .diagram { display: none; }
+  .phone-only { display: grid !important; }
   .diagram + .layers { display: block; }
   th, td { padding: 9px 11px; }
 }

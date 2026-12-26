@@ -92,13 +92,15 @@ export function initLaptop(calm: boolean): void {
   }
 
   // the lid opens once enough of the laptop is on screen (phones get it open: there it is taller than the screen)
+  // if its top already shows when the page loads, it opens right away, so the first view isn't empty there
   if (calm || innerWidth <= 700 || document.documentElement.classList.contains('returning')) return;
+  const peeking = laptop.getBoundingClientRect().top < innerHeight - 40;
   laptop.classList.add('shut');
   const io = new IntersectionObserver(entries => {
     if (!entries.some(e => e.isIntersecting)) return;
     laptop.classList.add('opening');
     laptop.classList.remove('shut');
     io.disconnect();
-  }, { threshold: .3 });
+  }, { threshold: peeking ? 0 : .3 });
   io.observe(laptop);
 }

@@ -45,9 +45,9 @@
 <main>
 <div class="intro">
   <h1><span class="write">AniSkolar</span></h1>
-  <p class="lead">A scholarship portal for De La Salle University – Dasmariñas. It's my capstone, and 15 scholarship offices will use it.</p>
+  <p class="lead">A scholarship portal for De La Salle University – Dasmariñas. It's my capstone, built for 15 scholarship offices.</p>
   <figure class="hero-shot">
-    <button class="shot shot-zoom" type="button" aria-label="Enlarge: The student dashboard. The student is made up."><img src="/src/assets/aniskolar/dashboard.webp" width="1900" height="902" loading="lazy" alt="The student dashboard for an SFAG scholar: a green banner with program, year level and GPA, then cards for the scholarship, duty-hour progress (25 of 70 hours) and an open renewal, the office's latest announcements and quick actions."></button>
+    <button class="shot shot-zoom" type="button" aria-label="Enlarge: The student dashboard. The student is made up."><picture><source media="(max-width: 700px)" srcset="/src/assets/aniskolar/dashboard-phone.webp" width="507" height="452"><img src="/src/assets/aniskolar/dashboard.webp" width="1900" height="902" loading="lazy" alt="The student dashboard for an SFAG scholar: a green banner with program, year level and GPA, then cards for the scholarship, duty-hour progress (25 of 70 hours) and an open renewal, the office's latest announcements and quick actions."></picture></button>
     <figcaption>The student dashboard. The student is made up.</figcaption>
   </figure>
   <dl class="tools">
@@ -55,6 +55,7 @@
     <div><dt>Team</dt><dd>Me, <a href="https://www.linkedin.com/in/paula-ng-7b11473b6/">Paula Mitchel Ng</a> and <a href="https://www.linkedin.com/in/allyson-martin-908914392/">Aiven Allyson Martin</a>. They worked on the design, research and testing, and I wrote almost all of the code.</dd></div>
     <div><dt>When</dt><dd>May 2026 – now</dd></div>
     <div><dt>Built with</dt><dd>React, TypeScript, Tailwind CSS, Node.js, Express, MongoDB, Clerk, Azure</dd></div>
+    <div class="phone-only"><dt>Code</dt><dd><a href="https://github.com/Lauron-PatrickJames/AniSkolar_Frontend">Frontend ↗︎</a> and <a href="https://github.com/Lauron-PatrickJames/AniSkolar_Backend">backend ↗︎</a></dd></div>
   </dl>
 </div>
 
@@ -84,7 +85,7 @@
     <div><dt>14 other offices</dt><dd>Run their own scholarships and see only their own scholars.</dd></div>
     <div><dt>Duty office heads</dt><dd>Confirm the hours scholars log, then evaluate them.</dd></div>
   </dl>
-  <p class="after">I've checked it with all 15 offices. Some asked for small changes, and others are eager to start using it, especially the AdSO.</p>
+  <p class="after">I checked it with all 15 offices. The AdSO is especially eager to start using it, and one office's suggestion became <a href="#on-leave">a new feature</a>.</p>
 </section>
 
 <section class="shots">
@@ -148,6 +149,8 @@
 <section class="decisions">
   <h2 class="label">things I had to figure out</h2>
 
+  <h3 id="on-leave">When the office head is away</h3>
+  <p>Office heads have 48 hours to confirm a scholar's duty, or it's removed. One office asked what happens when the head is away, and suggested a leave button. I built it: the AdSO sees who's on leave, and no duty expires until 48 hours after the head is back.</p>
   <h3>Rules belong on the server</h3>
   <p>A student can hold only one internally funded scholarship. Student Financial Aid Grant applications open only in June and July. Duty can't be logged over lunch. The API checks all of this on every save, so nobody gets around it by editing the page.</p>
 
@@ -176,6 +179,7 @@
     <li>Add the student publication's scholarship and the full 19-item evaluation form.</li>
   </ul>
 </section>
+<p class="up-next"><a href="talentflow">next project: TalentFlow →</a></p>
 </main>
 
 <footer>
