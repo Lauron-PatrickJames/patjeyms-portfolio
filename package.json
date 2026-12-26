@@ -2,7 +2,7 @@
   "name": "pat-lauron-portfolio",
   "private": true,
   "version": "2.0.0",
-  "description": "Pat Lauron's portfolio, presented as a vintage annual report.",
+  "description": "Pat Lauron's portfolio: the projects he's built and what he did on each.",
   "type": "module",
   "scripts": {
     "dev": "vite",
