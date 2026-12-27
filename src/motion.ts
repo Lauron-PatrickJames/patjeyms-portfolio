@@ -78,11 +78,11 @@ function navMarker(): void {
   const marker = nav?.querySelector<HTMLElement>('.marker');
   if (!nav || !marker) return;
   const links = [...nav.querySelectorAll('a')];
-  const sections = links.flatMap(link => {
-    const hash = link.getAttribute('href') ?? '';
-    const el = hash.startsWith('#') ? document.getElementById(hash.slice(1)) : null;
-    return el ? [{ link, el }] : [];
-  });
+  // a section without a link (leadership) takes the highlighter off the one before it
+  const sections = [...document.querySelectorAll('main > section')].map(el => ({
+    el,
+    link: links.find(link => el.id !== '' && link.getAttribute('href') === `#${el.id}`) ?? null,
+  }));
   let current: HTMLAnchorElement | null = null;
 
   const moveTo = (link: HTMLAnchorElement | null): void => {
@@ -165,8 +165,10 @@ function tuckNav(): void {
   }, { passive: true });
 }
 
-/** "starting January 2027" becomes "starting now" once January is over. */
-function updateStartDate(): void {
+/** The postmark shows this year, and "starting January 2027" becomes "starting now" once January is over. */
+function updateDates(): void {
+  const year = document.querySelector('.postmark .year');
+  if (year) year.textContent = String(new Date().getFullYear());
   if (Date.now() < new Date(2027, 1, 1).getTime()) return;
   document.querySelectorAll('[data-start]').forEach(el => { el.textContent = 'starting now'; });
 }
@@ -174,7 +176,7 @@ function updateStartDate(): void {
 // after landing on a project, links on this page scroll smoothly again
 addEventListener('load', () => setTimeout(() => document.documentElement.classList.add('settled'), 300));
 
-updateStartDate();
+updateDates();
 initLaptop(calm);
 navMarker();
 tuckNav();
